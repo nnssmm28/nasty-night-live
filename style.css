@@ -1,0 +1,181 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 25px 15px;
+  background: #100d0d;
+  color: white;
+  font-family: "Courier New", monospace;
+  text-align: center;
+}
+
+h1 {
+  color: #f5d061;
+  font-size: 42px;
+  letter-spacing: 4px;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  color: #a99286;
+  margin-bottom: 20px;
+}
+
+h2 {
+  color: #e98a43;
+  font-size: 16px;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.game-info {
+  display: flex;
+  justify-content: space-between;
+  max-width: 800px;
+  margin: 0 auto 15px;
+  color: #f5d061;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.game-info > div {
+  flex: 1;
+}
+
+.stat-label {
+  display: block;
+  font-size: 12px;
+  color: #a99286;
+  margin-bottom: 6px;
+}
+
+#timer {
+  color: #ff9a45;
+}
+
+#timer.urgent {
+  color: #ff4545;
+}
+
+#lives {
+  color: #ff5555;
+}
+
+canvas {
+  display: block;
+  margin: auto;
+  background: #100d0d;
+  border: 3px solid #d17b37;
+  max-width: 100%;
+  height: auto;
+}
+
+.meter-container {
+  max-width: 800px;
+  margin: 12px auto;
+}
+
+.meter-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #c7ada0;
+  margin-bottom: 6px;
+}
+
+.meter-track {
+  width: 100%;
+  height: 10px;
+  background: #32231f;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+#progressBar {
+  width: 0%;
+  height: 100%;
+  background: #ed8938;
+  transition: width 0.2s;
+}
+
+#nastyBar {
+  width: 100%;
+  height: 100%;
+  background: #94e37a;
+}
+
+#nastyStatus {
+  color: #94e37a;
+}
+
+button {
+  background: #f5d061;
+  color: #100d0d;
+  border: none;
+  padding: 15px 35px;
+  margin-top: 15px;
+  font-family: inherit;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #fff0a5;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.instructions {
+  color: #a99286;
+  font-size: 14px;
+}
+
+/* Difficulty selection */
+.difficulty-menu {
+  max-width: 800px;
+  margin: 14px auto 0;
+}
+.difficulty-heading {
+  color: #a99286;
+  font-size: 12px;
+  letter-spacing: 2px;
+  margin: 0 0 8px;
+}
+.difficulty-options {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.difficulty-options button {
+  --mode-color: #f5d061;
+  background: #21191a;
+  color: var(--mode-color);
+  border: 2px solid #493638;
+  padding: 9px 18px;
+  margin: 0;
+  font-size: 14px;
+}
+.difficulty-options [data-difficulty="easy"] {
+  --mode-color: #94e37a;
+}
+.difficulty-options [data-difficulty="hard"] {
+  --mode-color: #ff5555;
+}
+.difficulty-options button[aria-pressed="true"] {
+  border-color: var(--mode-color);
+  background: #392c2b;
+}
+.difficulty-options button:not(:disabled):hover {
+  border-color: var(--mode-color);
+}
+.difficulty-options button:focus-visible {
+  outline: 2px solid white;
+  outline-offset: 3px;
+}

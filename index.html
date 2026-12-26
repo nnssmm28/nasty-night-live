@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nasty Night Live</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" type="image/png" href="icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="icons/icon-192.png" />
+    <meta name="theme-color" content="#100d0d" />
+    <script src="install-app.js" defer></script>
+  </head>
+  <body>
+    <h1>NASTY NIGHT LIVE</h1>
+    <p class="subtitle">Christmas Edition 2026</p>
+
+    <h2 id="levelTitle">LEVEL 1 — QUIZ NIGHT AT MANU</h2>
+
+    <div class="game-info">
+      <div>
+        <span class="stat-label">SCORE</span>
+        <span id="score">0</span>
+      </div>
+
+      <div>
+        <span class="stat-label">TIME LEFT</span>
+        <span id="timer">01:00</span>
+      </div>
+
+      <div>
+        <span class="stat-label">LIVES</span>
+        <span id="lives">3</span>
+      </div>
+    </div>
+
+    <div class="meter-container">
+      <div class="meter-label">
+        <span>LEVEL PROGRESS</span>
+        <span id="progressText">0 / 1000</span>
+      </div>
+      <div class="meter-track">
+        <div id="progressBar"></div>
+      </div>
+    </div>
+
+    <canvas id="gameCanvas" width="800" height="450"></canvas>
+
+    <div class="meter-container">
+      <div class="meter-label">
+        <span>NASTY POWER</span>
+        <span id="nastyStatus">READY TO GET NASTY</span>
+      </div>
+      <div class="meter-track">
+        <div id="nastyBar"></div>
+      </div>
+    </div>
+
+    <div
+      id="difficultyMenu"
+      class="difficulty-menu"
+      role="group"
+      aria-label="Choose difficulty"
+    >
+      <p class="difficulty-heading">HOW NASTY ARE YOU?</p>
+      <div class="difficulty-options">
+        <button type="button" data-difficulty="easy" aria-pressed="false">
+          EASY
+        </button>
+        <button type="button" data-difficulty="moderate" aria-pressed="true">
+          MODERATE
+        </button>
+        <button type="button" data-difficulty="hard" aria-pressed="false">
+          HARD
+        </button>
+      </div>
+    </div>
+
+    <button id="startButton">START GAME</button>
+
+    <p class="instructions">← → Move &nbsp; | &nbsp; SPACE: Nasty Power</p>
+
+    <script src="game.js"></script>
+  </body>
+</html>
